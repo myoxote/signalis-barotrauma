@@ -15,7 +15,7 @@
       <Skill identifier="medical" level="30,35" />
     </Skills>
     <ItemSet>
-      <Item identifier="idcard" equip="true" showpreview="false" />
+      <Item identifier="starling_idcard" equip="true" showpreview="false" />
       <Item identifier="protektorveststar" equip="true" outfit="true" />
       <Item identifier="headset" equip="true" showpreview="false" />
       <Item identifier="divingknife" equip="true" />
@@ -49,7 +49,7 @@
       <Skill identifier="medical" level="20,30" />
     </Skills>
     <ItemSet>
-      <Item identifier="idcard" equip="true" showpreview="false" />
+      <Item identifier="storch_idcard" equip="true" showpreview="false" />
       <Item identifier="protektorvest" equip="true" outfit="true" />
       <Item identifier="headset" equip="true" showpreview="false" />
       <Item identifier="divingknife" equip="true" />
