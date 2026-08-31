@@ -1,25 +1,19 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
-  <Item name="ID Card" identifier="storch_idcard" description="STORCH ID Card" category="Equipment" Tags="smallitem,identitycard,idcard,id_security" cargocontaineridentifier="metalcrate">
+  <Item name="ID Card" identifier="storch_idcard" description="Allows limited access to areas of the sub." category="Equipment" Tags="smallitem,identitycard,idcard,id_security" cargocontaineridentifier="metalcrate">
     <PreferredContainer primary="crewcab" />
     <Price baseprice="10"></Price>
     <InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="192,64,64,64" origin="0.5,0.5" />
     <Sprite texture="Content/Items/idcard.png" depth="0.5" sourcerect="0,0,16,16" />
     <Body width="16" height="12" density="10.05" />
     <IdCard slots="Card,Any" msg="ItemMsgPickUpSelect" />
-    <ItemContainer capacity="1" maxstacksize="1" hideitems="true">
-      <Containable items="donorCard" />
-    </ItemContainer>
   </Item>
-  <Item name="ID Card" identifier="starling_idcard" description="STARLING ID Card" category="Equipment" Tags="smallitem,identitycard,idcard,id_security" cargocontaineridentifier="metalcrate">
+  <Item name="ID Card" identifier="starling_idcard" description="Allows limited access to areas of the sub." category="Equipment" Tags="smallitem,identitycard,idcard,id_security" cargocontaineridentifier="metalcrate">
     <PreferredContainer primary="crewcab" />
     <Price baseprice="10"></Price>
     <InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="192,64,64,64" origin="0.5,0.5" />
     <Sprite texture="Content/Items/idcard.png" depth="0.5" sourcerect="0,0,16,16" />
     <Body width="16" height="12" density="10.05" />
     <IdCard slots="Card,Any" msg="ItemMsgPickUpSelect" />
-    <ItemContainer capacity="1" maxstacksize="1" hideitems="true">
-      <Containable items="donorCard" />
-    </ItemContainer>
   </Item>
 </Items>
